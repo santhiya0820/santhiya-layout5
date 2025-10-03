@@ -1,0 +1,60 @@
+body {
+      background-color: #0e0e17;
+      color: white;
+  }
+.navbar-brand{
+    font-size: 30px;
+  }
+  .navbar-nav{
+    font-size: 20px;
+  }
+  .hero {
+      background: url('hero\ home\ image.png') center/cover no-repeat;
+      min-height: 60vh;
+      padding-top: 50px;
+  }
+.aa{
+    font-size: 20px;
+}
+  .text-orange {
+      color: #e55c00 !important;
+  }
+
+  .footer {
+      background-color: #121216;
+      color: white;
+      padding: 60px 20px 30px;
+  }
+
+  .footer h5 {
+      font-weight: bold;
+      margin-bottom: 20px;
+  }
+
+  .footer a {
+      color: #ffffff;
+      text-decoration: none;
+  }
+
+  .social-icons a {
+      color: white;
+      font-size: 1.2rem;
+      margin-right: 15px;
+      transition: color 0.3s;
+  }
+
+  .footer-bottom {
+      border-top: 1px solid #333;
+      margin-top: 30px;
+      padding-top: 20px;
+      font-size: 0.95rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+  }
+
+  @media (max-width: 768px) {
+      .footer .row>div {
+          margin-bottom: 30px;
+      }
+  }
